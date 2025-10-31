@@ -1,3 +1,4 @@
+
 # Wina Bwangu Mobile Money Booth Management System
 
 A comprehensive web application for managing mobile money booth operations for Wina Bwangu, a Zambian fintech company operating mobile money booths in Lusaka.
@@ -300,3 +301,4 @@ For technical support or questions:
 
 **Wina Bwangu Mobile Money Booth Management System**  
 *Empowering Zambian fintech operations through technology*
+
